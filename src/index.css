@@ -1,0 +1,73 @@
+/* Animated Pulse Rings for Hero Section */
+.pulse-ring {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 2px solid rgba(74, 0, 224, 0.3);
+  border-radius: 50%;
+  animation: pulse-ring 3s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.8);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+@import url('https://fonts.googleapis.com/css2?family=Athiti:wght@200;300;400;500;600;700&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Dark Theme Defaults */
+html {
+  scroll-behavior: smooth;
+  background-color: #0f0f1a; /* dark background */
+  color: #f4f4f8; /* light text */
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #0f0f1a;
+  color: #f4f4f8;
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+/* Dark theme text colors */
+.text-dark-default {
+  color: #f4f4f8;
+}
+
+/* Gradient background utility */
+.bg-jp-gradient {
+  background: linear-gradient(to right, #4A00E0, #8E2DE2);
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(to right, #4A00E0, #8E2DE2);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Keep your existing custom classes & animations */
+.text-navy-900 {
+  color: #1e3a8a;
+}
+
+.bg-navy-900 {
+  background-color: #1e3a8a;
+}
+
+/* Smooth scrolling for the entire page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ... rest of your existing CSS below unchanged ... */
